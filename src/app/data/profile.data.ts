@@ -125,7 +125,7 @@ export const EXPERIENCE: Job[] = [
     tags: ['Angular 14', 'Formly', 'REST APIs'],
   },
   {
-    role: 'Software Developer',
+    role: 'Software Engineer',
     company: 'Samtech Devices',
     period: 'Jan 2021 – Jun 2021',
     location: 'Chennai · On-site',
