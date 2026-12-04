@@ -40,14 +40,13 @@ export const PROFILE = {
   resumeUrl: 'Surendranath-B-Resume.pdf',
 
   stats: [
-    { value: 7, suffix: '', label: 'Years building web apps' },
-    { value: 5, suffix: '+', label: 'Years in Angular' },
+    { value: 7, suffix: '', label: 'Years in Angular' },
     { value: 4, suffix: '', label: 'Companies' },
     { value: 18, suffix: '', label: 'Latest Angular version' },
   ],
 
   about: [
-    "I'm a front-end engineer with 7 years of experience building web applications, most of them in Angular.",
+    "I'm a front-end engineer with 7 years of experience building web applications in Angular.",
     'Right now I work on EMSmart 2.0 at MedExpert Billing, a cloud billing and revenue-cycle platform for EMS (ambulance) providers. I build credit posting and 835 remittance workflows, claim submission tools and data-heavy grids.',
     'Before that, at Centelon, I built JSON-driven dynamic forms with Angular Formly and upgraded apps from Angular 9 to 14.',
   ],
@@ -146,7 +145,7 @@ export const EXPERIENCE: Job[] = [
       'Water Security Plan for CUBE, Project Management Consultant, a lead management system and Conybio',
       'Built REST APIs in PHP and MySQL',
     ],
-    tags: ['JavaScript', 'jQuery', 'PHP', 'MySQL'],
+    tags: ['Angular', 'JavaScript', 'jQuery', 'PHP', 'MySQL'],
   },
 ];
 
