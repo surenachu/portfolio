@@ -1,0 +1,28 @@
+<div class="progress" [style.transform]="'scaleX(' + progress() + ')'"></div>
+<div class="cursor-glow" aria-hidden="true"></div>
+
+<nav class="nav" [class.nav--solid]="scrolled()">
+  <div class="container nav__inner">
+    <a href="#home" class="nav__logo">{{ profile.shortName }}<span>.</span></a>
+
+    <button class="nav__toggle" (click)="menuOpen.set(!menuOpen())" [attr.aria-expanded]="menuOpen()" aria-label="Menu">
+      <span></span><span></span>
+    </button>
+
+    <ul class="nav__links" [class.open]="menuOpen()">
+      @for (l of links; track l.href) {
+        <li><a [href]="l.href" (click)="menuOpen.set(false)">{{ l.label }}</a></li>
+      }
+      <li><a class="btn btn--primary btn--sm" href="#contact" (click)="menuOpen.set(false)">Hire me</a></li>
+    </ul>
+  </div>
+</nav>
+
+<main>
+  <app-hero />
+  <app-about />
+  <app-skills />
+  <app-experience />
+  <app-features />
+  <app-contact />
+</main>
