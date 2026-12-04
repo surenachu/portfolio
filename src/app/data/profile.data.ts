@@ -95,7 +95,7 @@ export const SKILLS: SkillGroup[] = [
 
 export const EXPERIENCE: Job[] = [
   {
-    role: 'Software Engineer – Front End',
+    role: 'Software Engineer',
     company: 'MedExpert Billing',
     period: 'Feb 2025 – Present',
     location: 'Chennai · Hybrid',
