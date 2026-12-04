@@ -3,7 +3,7 @@
 
 <nav class="nav" [class.nav--solid]="scrolled()">
   <div class="container nav__inner">
-    <a href="#home" class="nav__logo">{{ profile.shortName }}<span>.</span></a>
+    <a href="#home" class="nav__logo">{{ profile.shortName }}</a>
 
     <button class="nav__toggle" (click)="menuOpen.set(!menuOpen())" [attr.aria-expanded]="menuOpen()" aria-label="Menu">
       <span></span><span></span>
