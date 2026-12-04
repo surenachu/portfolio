@@ -110,12 +110,13 @@ export const EXPERIENCE: Job[] = [
     tags: ['Angular 18', 'RxJS', 'ag-Grid', 'TypeScript'],
   },
   {
-    role: 'Software Engineer',
+    role: 'Lead Software Engineer',
     company: 'Centelon Solutions',
     period: 'Jul 2021 – Feb 2025',
     location: 'Pune · On-site',
     summary: 'Built the UI for digital onboarding, monitoring and document management products.',
     highlights: [
+      'Worked as team lead for the front-end team',
       'Upgraded applications from Angular 9 to Angular 14 and improved their performance',
       'Built JSON-driven dynamic forms with Angular Formly, reused across several projects',
       'Built components from wireframes for the MONITOR web app and the DMS document module',
