@@ -121,7 +121,7 @@ export const EXPERIENCE: Job[] = [
       'Built components from wireframes for the MONITOR web app and the DMS document module',
       'Recognised as a Standout Performer',
     ],
-    tags: ['Angular 14', 'Formly', 'REST APIs'],
+    tags: ['Angular 14', 'TypeScript', 'Formly', 'REST APIs'],
   },
   {
     role: 'Software Engineer',
@@ -133,7 +133,7 @@ export const EXPERIENCE: Job[] = [
       'Built a standalone Angular web app and the CARDIOSAM 1.0 web application',
       'Built the Dr.SmartHeart and SENSIT MW1050 Android apps in Java',
     ],
-    tags: ['Angular', 'Android', 'PHP'],
+    tags: ['Angular', 'TypeScript', 'Android', 'PHP'],
   },
   {
     role: 'Software Engineer',
@@ -145,7 +145,7 @@ export const EXPERIENCE: Job[] = [
       'Water Security Plan for CUBE, Project Management Consultant, a lead management system and Conybio',
       'Built REST APIs in PHP and MySQL',
     ],
-    tags: ['Angular', 'JavaScript', 'jQuery', 'PHP', 'MySQL'],
+    tags: ['Angular', 'TypeScript', 'JavaScript', 'jQuery', 'PHP', 'MySQL'],
   },
 ];
 
