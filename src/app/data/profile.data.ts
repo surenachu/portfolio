@@ -34,7 +34,7 @@ export const PROFILE = {
   tagline:
     'I build fast, reliable Angular applications that turn complex business rules into clear screens people trust.',
   location: 'Chennai, India',
-  email: 'buvaneshsurendranath@gmail.com',
+  email: 'surendranathbofficial@gmail.com',
   linkedin: 'https://www.linkedin.com/in/surendranath-b-52744790/',
   github: 'https://github.com/surenachu',
   resumeUrl: 'Surendranath-B-Resume.pdf',
